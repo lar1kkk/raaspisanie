@@ -1,0 +1,23 @@
+# Зависимости — ставятся через npm install
+node_modules/
+
+# Секреты и временные файлы
+data/config.json
+data/*.tmp
+public/*.tmp
+
+# Артефакты автозагрузки (Windows)
+start_hidden.vbs
+*.lnk
+
+# Системный мусор
+**/Thumbs.db
+.DS_Store
+
+# База данных SQLite (рабочие/временные файлы)
+data/schedule.db
+data/schedule.db-wal
+data/schedule.db-shm
+
+# Лог-файл сервера
+data/server.log
